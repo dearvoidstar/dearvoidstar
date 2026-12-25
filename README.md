@@ -1,8 +1,4 @@
-$\color{#beaadc}{\text{𝚌𝚘𝚗𝚜𝚒𝚍𝚎𝚛 𝚌𝚘𝚕𝚘𝚛𝚒𝚗𝚐 𝚖𝚢}}$ 
-</a>
-  <a href="https://colormytree.me/2026/01M8SM61JR5Q9VWJB0GKZ2CX76" target="_blank">
-   🎄... 
- </a>
+$\color{#beaadc}{\text{𝚃𝚑𝚊𝚗𝚔 𝚢𝚘𝚞 𝚝𝚛𝚎𝚎𝟺𝚝𝚑𝚎 𝚝𝚛𝚎𝚎 𝚌𝚘𝚕𝚘𝚛𝚜. 𝚖𝚎𝚛𝚛𝚢 𝚜𝚎𝚊𝚕𝚖𝚊𝚜!! :)}}$ 
 
 
 <img width="1000" src="https://github.com/user-attachments/assets/204eb677-b863-40e1-9981-61f7566be3a5" />
