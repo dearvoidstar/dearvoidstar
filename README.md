@@ -1,5 +1,3 @@
-$\color{#beaadc}{\text{𝚃𝚑𝚊𝚗𝚔 𝚢𝚘𝚞 𝟺 𝚝𝚑𝚎 𝚝𝚛𝚎𝚎 𝚌𝚘𝚕𝚘𝚛𝚜. 𝚖𝚎𝚛𝚛𝚢 𝚜𝚎𝚊𝚕𝚖𝚊𝚜!! :)}}$ 
-
 
 <img width="1000" src="https://github.com/user-attachments/assets/204eb677-b863-40e1-9981-61f7566be3a5" />
 
