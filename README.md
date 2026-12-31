@@ -1,4 +1,8 @@
-$\color{#958d9e}{\text{𝚙𝚛𝚎𝚟𝚒𝚘𝚞𝚜𝚕𝚢 𝚍𝚎𝚊𝚛𝚗𝚒𝚐𝚑𝚝𝚜𝚑𝚊𝚍𝚎}}$ ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=acacac&style=flat)
+<p align="center"> $$\color{#878696}𝙿𝚛𝚎\color{#90808a}𝚟𝚒𝚘𝚞\color{#8d8168}𝚜𝚕𝚢\ \color{#5a1919}𝚍𝚎𝚊\color{#a12688}𝚛𝚗𝚒\color{#4040af}𝚐𝚑𝚝\color{#3273aa}𝚜𝚑\color{#268c8c}𝚊𝚍𝚎$$
+</p>
+
+
+ ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=acacac&style=flat)
 
 $\color{#acacac}{\text{𝚍𝚘 𝚗𝚘𝚝 𝚑𝚟𝚢 𝚒𝚗𝚜𝚙𝚘 𝚘𝚛 𝚌𝚘𝚙𝚢 𝚖𝚢 𝚙𝚘𝚗𝚒𝚎𝚜 (╥﹏╥)}}$ 
 
@@ -20,7 +24,7 @@ $\color{#958d9e}{\text{𝚛𝚎𝚊𝚍 𝚋𝚢𝚒 𝚊𝚗𝚍 𝚍𝚗𝚒 �
  
 $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
  
-  $\color{#958d9e}{\text{@𝚋𝚒𝚜𝚔𝚢𝚝𝚊𝚖 𝚘𝚗 𝚝𝚠𝚝- 𝚙𝚏𝚙}}$
+  $\color{#958d9e}{\text{@𝚋𝚒𝚜𝚔𝚢𝚝𝚊𝚖 𝚘𝚗 𝚝𝚠𝚝- 𝚙𝚏𝚙 + 𝚖𝚊𝚒𝚗 𝚐𝚛𝚊𝚙𝚑𝚒𝚌}}$
 
  $\color{#958d9e}{\text{@𝚕𝚘𝚜𝚎𝚛𝚊𝚒𝚒𝚒 𝚘𝚗 𝚝𝚠𝚝- 𝚐𝚞𝚗𝚜𝚕𝚘𝚕 𝚙𝚏𝚙}}$
 
