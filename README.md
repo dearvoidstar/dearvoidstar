@@ -1,7 +1,5 @@
-<p align="center"> $$\color{#878696}𝙿𝚛𝚎\color{#90808a}𝚟𝚒𝚘𝚞\color{#8d8168}𝚜𝚕𝚢\ \color{#5a1919}𝚍𝚎𝚊\color{#a12688}𝚛𝚗𝚒\color{#4040af}𝚐𝚑𝚝\color{#3273aa}𝚜𝚑\color{#268c8c}𝚊𝚍𝚎$$
+<p align="center"> $$\color{#507392}𝙿𝚛𝚎\color{#4c6e94}𝚟𝚒𝚘𝚞\color{#3f557e}𝚜𝚕𝚢\ \color{#615e73}𝚍𝚎𝚊\color{#6b605c}𝚛𝚗𝚒\color{#b5a580}𝚐𝚑𝚝\color{#a1a691}𝚜𝚑\color{#507392}𝚊𝚍𝚎$$
 </p>
-
-
  ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=acacac&style=flat)
 
 $\color{#acacac}{\text{𝚍𝚘 𝚗𝚘𝚝 𝚑𝚟𝚢 𝚒𝚗𝚜𝚙𝚘 𝚘𝚛 𝚌𝚘𝚙𝚢 𝚖𝚢 𝚙𝚘𝚗𝚒𝚎𝚜 (╥﹏╥)}}$ 
