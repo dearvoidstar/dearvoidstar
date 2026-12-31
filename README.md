@@ -31,6 +31,8 @@ $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
  $\color{#958d9e}{\text{@𝚕𝚘𝚜𝚎𝚛𝚊𝚒𝚒𝚒 𝚘𝚗 𝚝𝚠𝚝- 𝚐𝚞𝚗𝚜𝚕𝚘𝚕 𝚙𝚏𝚙}}$
 
  $\color{#acacac}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
+ 
+ art on carrd is from sikzcleen on twt whoops did i ever put thrm here or did i forget? GGGULLPPPPPS
 
 
 
