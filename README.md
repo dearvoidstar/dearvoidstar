@@ -18,10 +18,8 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 </a> 
 
 
-</a> 
-<a href="https://dearvoidstar.atabook.org/" target="_blank">
-<p align="right">$\color{#ffffff}{\text{ hi im the atabook placeholder sign PLEAESEPLEASEPLEAEPLEAS}}$
-</a> 
+<p align="right">
+[https://dearvoidstar.atabook.org/](hi im the atabook placeholder sign PLEAESEPLEASEPLEAEPLEAS)
 
 
 
