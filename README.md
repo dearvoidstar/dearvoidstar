@@ -16,13 +16,6 @@ DIVIDER HERE THIS IS A PLACEHOLDER
   <a href="https://dearvoidstar.carrd.co/" target="_blank">
     <img align="left" width="200" src="https://github.com/user-attachments/assets/6f4dcbad-cf3f-4166-b724-4edbe48a5292 />
 
-     
- </a>
-  <a href="https://dearvoidstar.atabook.org/" target="_blank">
-    <img align="right" width="200" src="https://github.com/user-attachments/assets/3ffe42f5-f9ea-455b-bd0b-a9c52ad46b02" />
- 
-
-
 
 <div align="right">
  
@@ -32,9 +25,7 @@ $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
 
  $\color{#958d9e}{\text{@𝚕𝚘𝚜𝚎𝚛𝚊𝚒𝚒𝚒 𝚘𝚗 𝚝𝚠𝚝- 𝚐𝚞𝚗𝚜𝚕𝚘𝚕 𝚙𝚏𝚙}}$
 
- $\color{#acacac}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$
-
- $\color{#958d9e}{\text{@𝙲𝚛0𝚠𝙵𝚎𝚊𝚝𝚑𝚎𝚛𝚛 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚝𝚊𝚋𝚘𝚘𝚔 𝚌𝚕𝚒𝚌𝚔𝚎𝚛 𝚌𝚑𝚞𝚍𝚕𝚒𝚗𝚐}}$
+ $\color{#acacac}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
 
 
 
