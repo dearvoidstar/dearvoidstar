@@ -1,4 +1,4 @@
-<p align="center"> $$\color{#507392}𝙿𝚛𝚎\color{#4c6e94}𝚟𝚒𝚘𝚞\color{#3f557e}𝚜𝚕𝚢\ \color{#615e73}𝚍𝚎𝚊\color{#6b605c}𝚛𝚗𝚒\color{#b5a580}𝚐𝚑𝚝\color{#a1a691}𝚜𝚑\color{#507392}𝚊𝚍𝚎$$
+<p align="center"> $$\color{#47464b}𝙿𝚛𝚎\color{#507392}𝚟𝚒𝚘𝚞\color{#4c6e94}𝚜𝚕𝚢\ \color{#3f557e}𝚍𝚎𝚊\color{#615e73}𝚛𝚗𝚒\color{#6b605c}𝚐𝚑𝚝\color{#b5a580}𝚜𝚑\color{#a1a691}𝚊𝚍𝚎$$
 </p>
  ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=acacac&style=flat)
 
