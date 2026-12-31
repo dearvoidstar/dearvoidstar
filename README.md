@@ -8,7 +8,7 @@
 
 <p align="center"> $\color{#8e887b}{\text{𝚛𝚎𝚊𝚍 𝚋𝚢𝚒 𝚊𝚗𝚍 𝚍𝚗𝚒 𝚒𝚗 𝚌𝚊𝚛𝚛𝚍 :)}}$
 
- <p align="right"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
+ <p align="center"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
  
 
 
