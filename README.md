@@ -12,8 +12,10 @@
  
 DIVIDER HERE THIS IS A PLACEHOLDER
 
+</a> 
+<a href="https://dearvoidstar.carrd.co/" target="_blank">
+<p align="left"><img width="200" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
 
-<img align="left" width="200" src="https://github.com/user-attachments/assets/6f4dcbad-cf3f-4166-b724-4edbe48a5292 />
 
 
 <div align="right">
