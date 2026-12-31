@@ -1,5 +1,6 @@
 <p align="center"> $$\color{#47464b}𝙿𝚛𝚎\color{#507392}𝚟𝚒𝚘𝚞\color{#4c6e94}𝚜𝚕𝚢\ \color{#3f557e}𝚍𝚎𝚊\color{#615e73}𝚛𝚗𝚒\color{#6b605c}𝚐𝚑𝚝\color{#b5a580}𝚜𝚑\color{#a1a691}𝚊𝚍𝚎$$
 </p>
+
  ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=acacac&style=flat)
 
 $\color{#acacac}{\text{𝚍𝚘 𝚗𝚘𝚝 𝚑𝚟𝚢 𝚒𝚗𝚜𝚙𝚘 𝚘𝚛 𝚌𝚘𝚙𝚢 𝚖𝚢 𝚙𝚘𝚗𝚒𝚎𝚜 (╥﹏╥)}}$ 
