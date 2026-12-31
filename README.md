@@ -17,7 +17,7 @@
     <img align="left" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
  </a>
   <a href="https://dearvoidstar.atabook.org/" target="_blank">
-    <img align="left" width="175" src="https://github.com/user-attachments/assets/3ffe42f5-f9ea-455b-bd0b-a9c52ad46b02" />
+    <img align="left" width="200" src="https://github.com/user-attachments/assets/3ffe42f5-f9ea-455b-bd0b-a9c52ad46b02" />
 
 
 
