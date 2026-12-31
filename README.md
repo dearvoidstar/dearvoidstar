@@ -18,7 +18,7 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 </a> 
 
 
-<p align="right">
+
 </a> 
 <a href="https://dearvoidstar.atabook.org"
 hi im the atabook placeholder.sign PLEAESEPLEASEPLEAEPLEAS
