@@ -3,15 +3,12 @@
  
 <p align="left"> $$\color{#8e827b}𝙿𝚛𝚎\color{#8e887b}𝚟𝚒𝚘𝚞\color{#898e7b}𝚜𝚕𝚢\ \color{#7b9e83}𝚍𝚎𝚊\color{#7b9e83}𝚛𝚗𝚒\color{#898e7b}𝚐𝚑𝚝\color{#8e887b}𝚜𝚑\color{#8e827b}𝚊𝚍𝚎$$
 </p>
- <p align="right"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
   
 $\color{#8e827b}{\text{𝚍𝚘 𝚗𝚘𝚝 𝚑𝚟𝚢 𝚒𝚗𝚜𝚙𝚘/𝚌𝚘𝚙𝚢 𝚖𝚢 𝚙𝚘𝚗𝚒𝚎𝚜 :(}}$ 
-  
-$\color{#8e887b}{\text{𝚜𝚘𝚖𝚎𝚝𝚒𝚖𝚎𝚜 𝚟𝚎𝚛𝚢 𝚊𝚏𝚏𝚎𝚌𝚝𝚒𝚘𝚗𝚊𝚝𝚎 𝚠/𝚝𝚠𝚒𝚗𝚜 + 𝚓𝚘𝚔𝚒𝚗𝚐𝚕𝚢 𝚖𝚎𝚊𝚗}}$
-
-$\color{#898e7b}{\text{𝚏𝚎𝚎𝚕 𝚏𝚛𝚎𝚎 𝚝𝚘 𝚌𝚊𝚕𝚕 𝚖𝚎 𝚋𝚢 𝚝𝚑𝚎 𝚌𝚑𝚊𝚛𝚊𝚌𝚝𝚎𝚛 𝚒𝚖 𝚌𝚘𝚜𝚒𝚗𝚐 !!}}$
 
 $\color{#8e887b}{\text{𝚛𝚎𝚊𝚍 𝚋𝚢𝚒 𝚊𝚗𝚍 𝚍𝚗𝚒 𝚒𝚗 𝚌𝚊𝚛𝚛𝚍 :)}}$
+
+ <p align="right"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
 
  </a>
   <a href="https://dearvoidstar.carrd.co/" target="_blank">
