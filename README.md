@@ -14,7 +14,7 @@
 
  </a>
   <a href="https://dearvoidstar.carrd.co/" target="_blank">
-    <img align="center" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
+    <img align="left" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
  </a>
 
  
