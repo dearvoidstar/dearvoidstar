@@ -10,7 +10,14 @@
 
  <p align="center"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
  
+DIVIDER HERE THIS IS A PLACEHOLDER
 
+</a>
+  <a href="https://dearvoidstar.carrd.co/" target="_blank">
+    <img align="left" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
+ </a>
+  <a href="https://dearvoidstar.atabook.org/" target="_blank">
+    <img align="right" width="200" src="https://github.com/user-attachments/assets/3ffe42f5-f9ea-455b-bd0b-a9c52ad46b02" />
 
 
 <div align="right">
