@@ -16,6 +16,10 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 <a href="https://dearvoidstar.carrd.co/" target="_blank">
 <p align="left"><img width="200" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
 
+</a> 
+<a href="https://dearvoidstar.atabook.org/" target="_blank">
+<p align="right"> hi im the atabook placeholder
+
 
 
 <div align="right">
