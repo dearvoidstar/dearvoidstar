@@ -19,7 +19,7 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 
 
 <p align="right">
-[hi im the atabook placeholder.sign PLEAESEPLEASEPLEAEPLEAS]("https://dearvoidstar.atabook.org")
+[hi im the atabook placeholder.sign PLEAESEPLEASEPLEAEPLEAS](https://dearvoidstar.atabook.org)
 
 
 <div align="right">
