@@ -1,5 +1,5 @@
 
- ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=78658a&style=flat)
+ ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=7b9e83&style=flat)
  
 <p align="center"> $$\color{#8e827b}𝙿𝚛𝚎\color{#8e887b}𝚟𝚒𝚘𝚞\color{#898e7b}𝚜𝚕𝚢\ \color{#7b9e83}𝚍𝚎𝚊\color{#7b9e83}𝚛𝚗𝚒\color{#898e7b}𝚐𝚑𝚝\color{#8e887b}𝚜𝚑\color{#8e827b}𝚊𝚍𝚎$$
 </p>
@@ -16,7 +16,6 @@
   <a href="https://dearvoidstar.carrd.co/" target="_blank">
     <img align="left" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
  </a>
-
 
  
   <a href="https://dearvoidstar.atabook.org/" target="_blank">
