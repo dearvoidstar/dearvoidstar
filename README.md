@@ -17,13 +17,14 @@
     <img align="left" width="175" src="https://github.com/user-attachments/assets/6000dd1a-8b42-46ce-9eec-c458496e5db2" />
  </a>
 
- 
+
  
   <a href="https://dearvoidstar.atabook.org/" target="_blank">
     <img align="left" width="200" src="https://github.com/user-attachments/assets/3ffe42f5-f9ea-455b-bd0b-a9c52ad46b02" />
 
 
-<div align="center">
+
+<div align="right">
  
 $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
  
@@ -37,7 +38,7 @@ $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
 
 
 
-<div align="center"> 
+<div align="left"> 
  
 $\color{#958d9e}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 !! 𖹭.✮⋆˙(𝚒'𝚖 𝚋𝚘𝚞𝚗𝚌𝚒𝚗𝚐 𝚠𝚒𝚝𝚑 𝚐𝚕𝚎𝚎 👀)}}$
 
