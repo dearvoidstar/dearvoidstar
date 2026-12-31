@@ -1,7 +1,7 @@
 
  ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=78658a&style=flat)
  
-<p align="left"> $$\color{#8e827b}𝙿𝚛𝚎\color{#507392}𝚟𝚒𝚘𝚞\color{#4c6e94}𝚜𝚕𝚢\ \color{#3f557e}𝚍𝚎𝚊\color{#615e73}𝚛𝚗𝚒\color{#6b605c}𝚐𝚑𝚝\color{#b5a580}𝚜𝚑\color{#a1a691}𝚊𝚍𝚎$$
+<p align="left"> $$\color{#8e827b}𝙿𝚛𝚎\color{#8e887b}𝚟𝚒𝚘𝚞\color{#898e7b}𝚜𝚕𝚢\ \color{#7b9e83}𝚍𝚎𝚊\color{#7b9e83}𝚛𝚗𝚒\color{#898e7b}𝚐𝚑𝚝\color{#8e887b}𝚜𝚑\color{#8e827b}𝚊𝚍𝚎$$
 </p>
  <p align="right"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
 
