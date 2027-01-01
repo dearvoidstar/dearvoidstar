@@ -2,9 +2,6 @@
 <img width="500" src="https://github.com/user-attachments/assets/35668ad3-c61f-4a2a-9051-f7b01b514d2b" />
 
 
-
-
-
 <p align="center"> $$\color{#8e827b}𝙿𝚛𝚎\color{#8e887b}𝚟𝚒𝚘𝚞\color{#898e7b}𝚜𝚕𝚢\ \color{#7b9e83}𝚍𝚎𝚊\color{#7b9e83}𝚛𝚗𝚒\color{#898e7b}𝚐𝚑𝚝\color{#8e887b}𝚜𝚑\color{#8e827b}𝚊𝚍𝚎$$
 </p>
   
@@ -44,7 +41,10 @@ $\color{#8e827b}{\text{𝙸 𝚍𝚘𝚗'𝚝 𝚜𝚎𝚕𝚏-𝚗𝚘𝚖𝚒�
 
 </td>
 <div align="right">
- 
+
+ <table align="center" style="border: none; border-collapse: collapse; background: transparent;">
+  <tr style="border: none; background: transparent;">
+    <td style="border: none; vertical-align: middle; padding-right: 15px; background: transparent;">
  
 $\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
  
@@ -55,7 +55,7 @@ $\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
  $\color{#8e887b}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
 
   $\color{#8e827b}{\text{@𝚜𝚒𝚔𝚣𝚌𝚕𝚎𝚎𝚗 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚌𝚊𝚛𝚛𝚍 }}$ 
-
+</td>
   </tr>
 </table>
 
