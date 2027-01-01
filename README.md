@@ -31,7 +31,7 @@
 <div align="right">
  
  
-$\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜 I NEED A DIVIDER HERE TOO THE CLICKERS ARE SO FAT DUDE}}$
+$\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
  
   $\color{#958d9e}{\text{@𝚋𝚒𝚜𝚔𝚢𝚝𝚊𝚖 𝚘𝚗 𝚝𝚠𝚝- 𝚙𝚏𝚙 + 𝚖𝚊𝚒𝚗 𝚐𝚛𝚊𝚙𝚑𝚒𝚌}}$
 
