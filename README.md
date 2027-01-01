@@ -14,11 +14,11 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 
 </a> 
 <a href="https://dearvoidstar.carrd.co/" target="_blank">
-<p align="left"><img width="300" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
+<p align="left"><img width="250" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
 <p/>
 </a> 
 <a href="https://dearvoidstar.atabook.org" target="_blank">
-<p align="right"><img width="300" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
+<p align="right"><img width="250" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
 <p/>
 
 
