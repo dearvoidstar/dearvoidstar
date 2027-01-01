@@ -16,17 +16,10 @@
  
   <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
-<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px; margin: 0 auto;"> 
- <a href="https://dearvoidstar.carrd.co/" target="_blank">
- <img align="left" width="250" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
-  </a> 
-<a href="https://dearvoidstar.atabook.org" target="_blank">
- <img align="right" width="275" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
-  </a> 
-</p>
 
-
-<div align="left">
+<table align="center" style="border: none; border-collapse: collapse; background: transparent;">
+  <tr style="border: none; background: transparent;">
+    <td style="border: none; vertical-align: middle; padding-right: 15px; background: transparent;">
   
 $\color{#8e887b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 𖹭.✮⋆˙(𝚒'𝚖 𝚋𝚘𝚞𝚗𝚌𝚒𝚗𝚐 𝚠𝚒𝚝𝚑 𝚐𝚕𝚎𝚎 👀)}}$
 
@@ -49,7 +42,7 @@ $\color{#8e887b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 𖹭.✮�
 
 $\color{#8e827b}{\text{𝙸 𝚍𝚘𝚗'𝚝 𝚜𝚎𝚕𝚏-𝚗𝚘𝚖𝚒𝚗𝚊𝚝𝚎. 𝚃𝚎𝚕𝚕 𝚖𝚎 𝚒𝚏 𝚢𝚘𝚞 𝚜𝚎𝚎 𝚖𝚎 𝚜𝚘𝚖𝚎𝚠𝚑𝚎𝚛𝚎 𝚎𝚕𝚜𝚎 !!}}$ 
 
-
+</td>
 <div align="right">
  
  
@@ -62,6 +55,11 @@ $\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
  $\color{#8e887b}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
 
   $\color{#8e827b}{\text{@𝚜𝚒𝚔𝚣𝚌𝚕𝚎𝚎𝚗 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚌𝚊𝚛𝚛𝚍 }}$ 
+
+  </tr>
+</table>
+
+
 
 
  <p align="center">
