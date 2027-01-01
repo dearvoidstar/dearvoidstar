@@ -62,6 +62,10 @@ $\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
  $\color{#8e887b}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
 
   $\color{#8e827b}{\text{@𝚜𝚒𝚔𝚣𝚌𝚕𝚎𝚎𝚗 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚌𝚊𝚛𝚛𝚍 }}$ 
- 
+
+
+ <p align="center">
+   <img width="500" src="https://github.com/user-attachments/assets/3d912cb0-4b66-4841-b177-80f64541eb34" />
+
 
 
