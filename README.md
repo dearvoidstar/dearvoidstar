@@ -10,7 +10,7 @@
 
  <p align="center"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
  
-DIVIDER HERE THIS IS A PLACEHOLDER
+<img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
 </a> 
 <a href="https://dearvoidstar.carrd.co/" target="_blank">
@@ -19,8 +19,10 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 <a href="https://dearvoidstar.atabook.org" target="_blank">
 <img align="right" width="275" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
 
+<img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
 <div align="right">
+ 
  
 $\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜 I NEED A DIVIDER HERE TOO THE CLICKERS ARE SO FAT DUDE}}$
  
