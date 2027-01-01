@@ -48,14 +48,15 @@ $\color{#8e827b}{\text{𝙸 𝚍𝚘𝚗'𝚝 𝚜𝚎𝚕𝚏-𝚗𝚘𝚖𝚒�
 <div align="right">
  
  
-$\color{#acacac}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
+$\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜𝚞𝚖𝚎 𝚊𝚕𝚕 𝚜𝚙𝚊𝚌𝚎𝚜 𝚒𝚗 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 𝚊𝚛𝚎 𝚞𝚗𝚍𝚎𝚛𝚜𝚌𝚘𝚛𝚎𝚜}}$
  
-  $\color{#958d9e}{\text{@𝚋𝚒𝚜𝚔𝚢𝚝𝚊𝚖 𝚘𝚗 𝚝𝚠𝚝- 𝚙𝚏𝚙 + 𝚖𝚊𝚒𝚗 𝚐𝚛𝚊𝚙𝚑𝚒𝚌}}$
+  $\color{#8e887b}{\text{@𝚋𝚒𝚜𝚔𝚢𝚝𝚊𝚖 𝚘𝚗 𝚝𝚠𝚝- 𝚙𝚏𝚙 + 𝚖𝚊𝚒𝚗 𝚐𝚛𝚊𝚙𝚑𝚒𝚌}}$
 
- $\color{#958d9e}{\text{@𝚕𝚘𝚜𝚎𝚛𝚊𝚒𝚒𝚒 𝚘𝚗 𝚝𝚠𝚝- 𝚐𝚞𝚗𝚜𝚕𝚘𝚕 𝚙𝚏𝚙}}$
+ $\color{#7b9e83}{\text{@𝚕𝚘𝚜𝚎𝚛𝚊𝚒𝚒𝚒 𝚘𝚗 𝚝𝚠𝚝- 𝚐𝚞𝚗𝚜𝚕𝚘𝚕 𝚙𝚏𝚙}}$
 
- $\color{#acacac}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
+ $\color{#8e887b}{\text{@𝚙𝚘𝚔𝚊𝚕𝚎𝚝𝚝𝚎 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚜𝚝𝚛𝚊𝚠𝚙𝚊𝚐𝚎}}$ 
+
+  $\color{#8e827b}{\text{@𝚜𝚒𝚔𝚣𝚌𝚕𝚎𝚎𝚗 𝚘𝚗 𝚝𝚠𝚝- 𝚊𝚛𝚝 𝚘𝚗 𝚌𝚊𝚛𝚛𝚍 }}$ 
  
- art on carrd is from sikzcleen on twt whoops did i ever put thrm here or did i forget? GGGULLPPPPPS
 
 
