@@ -5,10 +5,8 @@
 <p align="center"> $\color{#8e827b}{\text{𝚍𝚘 𝚗𝚘𝚝 𝚑𝚟𝚢 𝚒𝚗𝚜𝚙𝚘/𝚌𝚘𝚙𝚢 𝚖𝚢 𝚙𝚘𝚗𝚒𝚎𝚜 :(}}$ 
 
 <p align="center"> $\color{#8e887b}{\text{𝚛𝚎𝚊𝚍 𝚋𝚢𝚒 𝚊𝚗𝚍 𝚍𝚗𝚒 𝚒𝚗 𝚌𝚊𝚛𝚛𝚍 :)}}$
-
+  
  ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&align="center"&color=7b9e83&style=flat)
-
- <p align="center"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
  
   <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
