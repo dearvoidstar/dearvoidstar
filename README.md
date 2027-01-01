@@ -10,7 +10,7 @@
  
   <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
-<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px; margin: 0 auto;"> 
+<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px; margin: 0 auto;"> 
  <a href="https://dearvoidstar.carrd.co/" target="_blank">
  <img align="left" width="250" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
   </a> 
