@@ -64,7 +64,7 @@ $\color{#8e827b}{\text{𝚊𝚛𝚝 𝚌𝚛𝚎𝚍𝚒𝚝𝚜- 𝚊𝚜𝚜�
 
 
  <p align="center">
-   <img width="500" src="https://github.com/user-attachments/assets/3d912cb0-4b66-4841-b177-80f64541eb34" />
+   <img width="1000" src="https://github.com/user-attachments/assets/3d912cb0-4b66-4841-b177-80f64541eb34" />
 
 
 
