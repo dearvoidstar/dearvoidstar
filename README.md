@@ -1,7 +1,6 @@
 
 <p align="center"> 
 
- 
 ![](https://komarev.com/ghpvc/?username=dearvoidstar&label=Ѕ𝕥𝘢ⲅ𝒔&color=7b9e83&style=flat)
  
 <p align="center"> $$\color{#8e827b}𝙿𝚛𝚎\color{#8e887b}𝚟𝚒𝚘𝚞\color{#898e7b}𝚜𝚕𝚢\ \color{#7b9e83}𝚍𝚎𝚊\color{#7b9e83}𝚛𝚗𝚒\color{#898e7b}𝚐𝚑𝚝\color{#8e887b}𝚜𝚑\color{#8e827b}𝚊𝚍𝚎$$
