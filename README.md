@@ -19,8 +19,8 @@
   </a> 
 </p>
 
- 
- <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
+ <div align="center">
+ <img width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
 <div align="right">
  
