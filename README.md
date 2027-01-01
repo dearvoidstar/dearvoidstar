@@ -19,7 +19,6 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 <a href="https://dearvoidstar.atabook.org" target="_blank">
 <img align="right" width="250" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
 
-2nd divider
 
 <div align="right">
  
