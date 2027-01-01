@@ -17,7 +17,7 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 <img align="left" width="250" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
 </a> 
 <a href="https://dearvoidstar.atabook.org" target="_blank">
-<img align="right" width="250" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
+<img align="right" width="275" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
 
 
 <div align="right">
