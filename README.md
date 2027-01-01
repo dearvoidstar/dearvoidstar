@@ -22,26 +22,26 @@
 
 <div align="left"> 
  
-$\color{#958d9e}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 !! 𖹭.✮⋆˙(𝚒'𝚖 𝚋𝚘𝚞𝚗𝚌𝚒𝚗𝚐 𝚠𝚒𝚝𝚑 𝚐𝚕𝚎𝚎 👀)}}$
+$\color{#8e827b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 !! 𖹭.✮⋆˙(𝚒'𝚖 𝚋𝚘𝚞𝚗𝚌𝚒𝚗𝚐 𝚠𝚒𝚝𝚑 𝚐𝚕𝚎𝚎 👀)}}$
 
-[daggerstruckmage](https://github.com/daggerstruckmage)-  $\color{#acacac}{\text{𝙿𝚛𝚎𝚝𝚝𝚒𝚎𝚜𝚝 𝙿𝚘𝚗𝚒𝚎𝚜, 𝙽𝚘𝚕𝚒 𝚘𝚏 𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗}}$
+[daggerstruckmage](https://github.com/daggerstruckmage)-  $\color{#8e887b}{\text{𝙿𝚛𝚎𝚝𝚝𝚒𝚎𝚜𝚝 𝙿𝚘𝚗𝚒𝚎𝚜, 𝙽𝚘𝚕𝚒 𝚘𝚏 𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗}}$
 
-[pt-of-forsaken](https://github.com/pt-of-forsaken)-  $\color{#958d9e}{\text{𝚙𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝙽𝚘𝚕𝚒}}$
+[pt-of-forsaken](https://github.com/pt-of-forsaken)-  $\color{#898e7b}{\text{𝚙𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝙽𝚘𝚕𝚒}}$
 
-[pt-everypony](https://github.com/pt-everypony)- $\color{#acacac}{\text{𝚊𝚠𝚎𝚜𝚘𝚖𝚎 𝚜𝚊𝚞𝚌𝚎𝚜}}$
+[pt-everypony](https://github.com/pt-everypony)- $\color{#7b9e83}{\text{𝚊𝚠𝚎𝚜𝚘𝚖𝚎 𝚜𝚊𝚞𝚌𝚎𝚜}}$
 
-[bug-town](https://github.com/bug-town)-  $\color{#958d9e}{\text{𝚠𝚑𝚒𝚖𝚜𝚒𝚌𝚊𝚕 𝚙𝚎𝚘𝚙𝚕𝚎, 𝚔𝚗𝚘𝚠 𝚕𝚎𝚎 / 𝚗𝚘𝚕𝚒 (𝚏𝚘𝚛𝚜𝚊𝚔𝚎𝚗)}}$
+[bug-town](https://github.com/bug-town)-  $\color{#586e00}{\text{𝚠𝚑𝚒𝚖𝚜𝚒𝚌𝚊𝚕 𝚙𝚎𝚘𝚙𝚕𝚎, 𝚔𝚗𝚘𝚠 𝚕𝚎𝚎 / 𝚗𝚘𝚕𝚒 (𝚏𝚘𝚛𝚜𝚊𝚔𝚎𝚗)}}$
 
-[pt-hall-of-fans](https://github.com/pt-hall-of-fans)- $\color{#acacac}{\text{𝙱𝚒𝚐𝚐𝚎𝚜𝚝 𝙵𝚊𝚗 𝚘𝚏 𝙽𝚘𝚕𝚒}}$
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans)- $\color{#586e00}{\text{𝙱𝚒𝚐𝚐𝚎𝚜𝚝 𝙵𝚊𝚗 𝚘𝚏 𝙽𝚘𝚕𝚒}}$
 
-[PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)-  $\color{#958d9e}{\text{𝙽𝙸𝙲𝙴 𝙻𝙸𝚂𝚃 !!}}$
+[PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)-  $\color{#7b9e83}{\text{𝙽𝙸𝙲𝙴 𝙻𝙸𝚂𝚃 !!}}$
 
-[pt-inferno](https://github.com/pt-inferno)- $\color{#acacac}{\text{𝙶𝚕𝚞𝚝𝚝𝚘𝚗𝚢}}$
+[pt-inferno](https://github.com/pt-inferno)- $\color{#898e7b}{\text{𝙶𝚕𝚞𝚝𝚝𝚘𝚗𝚢}}$
 
-[pt-fandom](https://github.com/pt-fandom)- $\color{#958d9e}{\text{𝙽𝚘𝚕𝚒}}$
+[pt-fandom](https://github.com/pt-fandom)- $\color{#8e887b}{\text{𝙽𝚘𝚕𝚒}}$
 
 
-$\color{#acacac}{\text{𝙸 𝚍𝚘𝚗'𝚝 𝚜𝚎𝚕𝚏-𝚗𝚘𝚖𝚒𝚗𝚊𝚝𝚎. 𝚃𝚎𝚕𝚕 𝚖𝚎 𝚒𝚏 𝚢𝚘𝚞 𝚜𝚎𝚎 𝚖𝚎 𝚜𝚘𝚖𝚎𝚠𝚑𝚎𝚛𝚎 𝚎𝚕𝚜𝚎 !!}}$ 
+$\color{#8e827b}{\text{𝙸 𝚍𝚘𝚗'𝚝 𝚜𝚎𝚕𝚏-𝚗𝚘𝚖𝚒𝚗𝚊𝚝𝚎. 𝚃𝚎𝚕𝚕 𝚖𝚎 𝚒𝚏 𝚢𝚘𝚞 𝚜𝚎𝚎 𝚖𝚎 𝚜𝚘𝚖𝚎𝚠𝚑𝚎𝚛𝚎 𝚎𝚕𝚜𝚎 !!}}$ 
 
 
 
