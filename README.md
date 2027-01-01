@@ -17,9 +17,10 @@ DIVIDER HERE THIS IS A PLACEHOLDER
 <p align="left"><img width="200" src="https://github.com/user-attachments/assets/a6364141-0c6d-467a-9b38-dd7ca9c30143" />
 <p/>
 
-
-
-[hi im the atabook placeholder.sign PLEAESEPLEASEPLEAEPLEAS](https://dearvoidstar.atabook.org)
+</a> 
+<a href="https://dearvoidstar.atabook.org" target="_blank">
+<p align="right"><img width="200" src="https://github.com/user-attachments/assets/7fb6d256-2f9d-4a6a-9c2a-eb9b5af3c1f6" />
+<p/>
 
 
 <div align="right">
