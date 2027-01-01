@@ -30,9 +30,9 @@ $\color{#8e827b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 !! 𖹭.�
 
 [pt-everypony](https://github.com/pt-everypony)- $\color{#7b9e83}{\text{𝚊𝚠𝚎𝚜𝚘𝚖𝚎 𝚜𝚊𝚞𝚌𝚎𝚜}}$
 
-[bug-town](https://github.com/bug-town)-  $\color{#586e00}{\text{𝚠𝚑𝚒𝚖𝚜𝚒𝚌𝚊𝚕 𝚙𝚎𝚘𝚙𝚕𝚎, 𝚔𝚗𝚘𝚠 𝚕𝚎𝚎 / 𝚗𝚘𝚕𝚒 (𝚏𝚘𝚛𝚜𝚊𝚔𝚎𝚗)}}$
+[bug-town](https://github.com/bug-town)-  $\color{#94b99c}{\text{𝚠𝚑𝚒𝚖𝚜𝚒𝚌𝚊𝚕 𝚙𝚎𝚘𝚙𝚕𝚎, 𝚔𝚗𝚘𝚠 𝚕𝚎𝚎 / 𝚗𝚘𝚕𝚒 (𝚏𝚘𝚛𝚜𝚊𝚔𝚎𝚗)}}$
 
-[pt-hall-of-fans](https://github.com/pt-hall-of-fans)- $\color{#586e00}{\text{𝙱𝚒𝚐𝚐𝚎𝚜𝚝 𝙵𝚊𝚗 𝚘𝚏 𝙽𝚘𝚕𝚒}}$
+[pt-hall-of-fans](https://github.com/pt-hall-of-fans)- $\color{#94b99c}{\text{𝙱𝚒𝚐𝚐𝚎𝚜𝚝 𝙵𝚊𝚗 𝚘𝚏 𝙽𝚘𝚕𝚒}}$
 
 [PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)-  $\color{#7b9e83}{\text{𝙽𝙸𝙲𝙴 𝙻𝙸𝚂𝚃 !!}}$
 
