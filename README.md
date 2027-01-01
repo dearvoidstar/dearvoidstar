@@ -10,7 +10,7 @@
 
  <p align="center"><img width="500" src="https://github.com/user-attachments/assets/4d90eccd-5f46-42e2-9589-1071e7b23259" />
  
-<img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
+  <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
 
 
@@ -26,7 +26,7 @@
 
 
 
-<img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
+ <img align="center" width="350" src="https://github.com/user-attachments/assets/6fa6572b-33c2-4487-869b-a38ecc8063fd" />
 
 <div align="right">
  
