@@ -38,6 +38,7 @@ $\color{#8e887b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 𖹭.✮�
 
 [pt-fandom](https://github.com/pt-fandom)- $\color{#8e887b}{\text{𝙽𝚘𝚕𝚒}}$
 
+[the-nominator](https://github.com/the-nominator)- $\color{#898e7b}{\text{𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝙽𝚘𝚕𝚒 (𝚁𝚘𝚋𝚕𝚘𝚡))}}$
 
 </td>
 <div align="right">
