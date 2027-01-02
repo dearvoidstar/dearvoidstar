@@ -36,7 +36,7 @@ $\color{#8e887b}{\text{(𝙽𝙾𝙻𝙸)𝙽𝙰𝚃𝙸𝙾𝙽𝚂 𖹭.✮�
 
 [pt-inferno](https://github.com/pt-inferno)- $\color{#898e7b}{\text{𝙶𝚕𝚞𝚝𝚝𝚘𝚗𝚢}}$
 
-[pt-fandom](https://github.com/pt-fandom)- $\color{#8e887b}{\text{𝙽𝚘𝚕𝚒}}$
+[pt-fandom](https://github.com/pt-fandom)- $\color{#8e887b}{\text{𝙽𝚘𝚕𝚒.ᐟ.ᐟ}}$
 
 [the-nominator](https://github.com/the-nominator)- $\color{#898e7b}{\text{𝙿𝚘𝚗𝚢𝚝𝚘𝚠𝚗'𝚜 𝙽𝚘𝚕𝚒 (𝚁𝚘𝚋𝚕𝚘𝚡)}}$
 
